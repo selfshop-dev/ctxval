@@ -11,4 +11,4 @@ jobs:
     name: Update
     runs-on: ubuntu-latest
     steps:
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
